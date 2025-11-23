@@ -1,0 +1,8 @@
+{
+  "name": "Nix in de fridge",
+  "description": "Een slimme kookassistent die je koelkast analyseert om recepten voor te stellen en je stap-voor-stap helpt koken.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
